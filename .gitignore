@@ -1,0 +1,96 @@
+# OSX
+.DS_Store
+
+# Xcode
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+*.xcworkspace/xcshareddata/
+ios/build/
+!ios/Flutter/
+
+# CocoaPods
+ios/Pods/
+ios/Podfile.lock
+
+# Android/IntelliJ
+android/.gradle/
+android/build/
+.idea/
+*.iml
+*.apk
+local.properties
+android/app/build/
+android/app/.cxx/
+android/captures/
+android/app/src/main/assets/index.android.bundle
+android/app/src/main/res/drawable-mdpi/
+
+# React Native specific
+node_modules/
+npm-debug.log*
+yarn-error.log*
+/coverage/
+.e2e/
+*.log
+*.tmp
+*.temp
+
+# BUCK
+buck-out/
+\.buckd/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+
+# Expo
+.expo/
+.expo-shared/
+
+# Build output
+*.jsbundle
+*.map
+*.pack
+*.sig
+*.assets
+
+# Temp files
+*.swp
+*.swo
+*.swn
+*.tmp
+*.temp
+
+# Logs and debugging
+*.log
+*.log.*
+
+# Miscellaneous
+*.bak
+*.orig
+*.rej
+*.bin
+*.crt
+*.key
+
+
+# Environment files
+.env
+.env.local
+.env.*.local
+ios/.xcode.env.local
